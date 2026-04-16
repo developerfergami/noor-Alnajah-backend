@@ -1,0 +1,26 @@
+[
+  {
+    "title": "The Future of AI in Enterprise",
+    "slug": "future-of-ai-enterprise",
+    "content": "Artificial Intelligence is no longer a buzzword; it's a fundamental shift in how businesses operate. From automated customer support to predictive analytics, AI is driving efficiency across all sectors.",
+    "thumbnail": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80&w=800",
+    "tags": ["AI", "Enterprise", "Future"],
+    "isPublished": true
+  },
+  {
+    "title": "Mastering Digital Transformation",
+    "slug": "mastering-digital-transformation",
+    "content": "Digital transformation is a journey, not a destination. It involves integrating digital technology into all areas of a business, fundamentally changing how you operate and deliver value to customers.",
+    "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
+    "tags": ["Digital", "Strategy", "Business"],
+    "isPublished": true
+  },
+  {
+    "title": "Cloud Computing: Why It Matters",
+    "slug": "cloud-computing-matters",
+    "content": "Scalability, security, and flexibility—these are the pillars of modern cloud computing. Small and medium enterprises are leveraging the cloud to compete with global giants.",
+    "thumbnail": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&q=80&w=800",
+    "tags": ["Cloud", "Technology", "Infrastructure"],
+    "isPublished": true
+  }
+]

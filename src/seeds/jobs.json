@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Senior Solutions Architect",
+    "slug": "senior-solutions-architect",
+    "department": "Engineering",
+    "location": "Dubai / Remote",
+    "type": "Full-time",
+    "salary": "90k - 120k AED",
+    "description": "We are looking for a Senior Solutions Architect to lead our technical strategy and architecture. You will be responsible for designing scalable, high-performance systems and leading a team of developers.",
+    "requirements": [
+      "10+ years of software engineering experience",
+      "Expertise in Cloud Architecture (AWS/Azure)",
+      "Strong leadership skills",
+      "Experience with Node.js and MongoDB"
+    ],
+    "benefits": [
+      "Competitive salary",
+      "Health insurance",
+      "Flexible working hours",
+      "Annual retreats"
+    ]
+  },
+  {
+    "title": "UI/UX Product Designer",
+    "slug": "ui-ux-product-designer",
+    "department": "Design",
+    "location": "Remote",
+    "type": "Full-time",
+    "salary": "60k - 80k AED",
+    "description": "Join our design team to create stunning, user-centric interfaces for our clients. You'll work closely with product managers and engineers to bring futuristic designs to life.",
+    "requirements": [
+      "5+ years of UI/UX design experience",
+      "Mastery of Figma",
+      "Portfolio demonstrating clean, modern design",
+      "Passion for animation and interactivity"
+    ],
+    "benefits": [
+      "Remote-first culture",
+      "Modern hardware budget",
+      "Unlimited PTO",
+      "Collaborative environment"
+    ]
+  },
+  {
+    "title": "Project Manager",
+    "slug": "project-manager",
+    "department": "Operations",
+    "location": "London / Hybrid",
+    "type": "Full-time",
+    "salary": "£60k - £80k",
+    "description": "We need a Project Manager to oversee our complex client implementations. You'll be the bridge between our technical team and our business stakeholders.",
+    "requirements": [
+      "5+ years of project management experience",
+      "Strong communication skills",
+      "Experience with Agile/Scrum",
+      "Technical background is a plus"
+    ],
+    "benefits": [
+      "Hybrid work policy",
+      "Pension scheme",
+      "Professional development budget",
+      "Central London office access"
+    ]
+  }
+]

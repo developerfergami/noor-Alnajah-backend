@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Global Logistics Hub",
+    "description": "A centralized management system for international shipping and warehouse automation.",
+    "client": "LogiCo Group",
+    "images": [
+      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=800"
+    ],
+    "tags": ["Enterprise", "Automations"],
+    "isHighlight": true
+  },
+  {
+    "title": "Zenith Banking App",
+    "description": "Next-gen fintech mobile application with biometric security and real-time transaction tracking.",
+    "client": "Zenith Finance",
+    "images": [
+      "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&q=80&w=800"
+    ],
+    "tags": ["Mobile", "Fintech"],
+    "isHighlight": true
+  },
+  {
+    "title": "Nexus E-Commerce",
+    "description": "Headless commerce platform optimized for high-traffic retail brands with lightning-fast performance.",
+    "client": "Nexus Retail",
+    "images": [
+      "https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&q=80&w=800"
+    ],
+    "tags": ["Web", "Retail"],
+    "isHighlight": false
+  }
+]

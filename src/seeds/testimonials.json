@@ -1,0 +1,92 @@
+[
+  {
+    "clientName": "Sarah Johnson",
+    "designation": "CEO of TechFlow",
+    "email": "sarah.johnson@techflow.com",
+    "phone": "+1 415 555 0142",
+    "feedback": "Noor Alnajah transformed our business model. Their futuristic approach and dedication to quality are second to none in the industry.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "Michael Chen",
+    "designation": "CTO at GlobalLink",
+    "email": "michael.chen@globallink.com",
+    "phone": "+1 646 555 0128",
+    "feedback": "The custom ERP solution developed for us has saved thousands of man-hours. Highly recommended for any scaling business.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "Elena Rodriguez",
+    "designation": "Product Manager, InnovateX",
+    "email": "elena.rodriguez@innovatex.com",
+    "phone": "+34 91 555 0199",
+    "feedback": "Professional, fast, and extremely knowledgeable. They delivered our mobile app ahead of schedule and with zero bugs.",
+    "rating": 4,
+    "isApproved": true
+  },
+  {
+    "clientName": "David Patel",
+    "designation": "Founder & CEO, AIStartup Ltd",
+    "email": "david.patel@aistartup.co.uk",
+    "phone": "+44 20 7946 0345",
+    "feedback": "Noor Alnajah built our AI-powered recommendation engine from scratch. Their expertise in ML integration and scalable architecture exceeded all expectations. Deployment was flawless.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "Aisha Khan",
+    "designation": "Head of E-commerce, GulfTrade",
+    "email": "aisha.khan@gulftrade.ae",
+    "phone": "+971 4 555 0789",
+    "feedback": "Our new e-commerce platform handles 10x traffic with sub-second load times. Noor Alnajah's optimization techniques are industry-leading. Revenue up 45% in first quarter.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "Robert Müller",
+    "designation": "IT Director, EuroTech GmbH",
+    "email": "robert.mueller@eurotech.de",
+    "phone": "+49 30 555 0123",
+    "feedback": "Enterprise CRM implementation was complex but Noor Alnajah delivered on time and budget. Minor issues resolved quickly during warranty period. Strong German communication.",
+    "rating": 4,
+    "isApproved": true
+  },
+  {
+    "clientName": "Lisa Wong",
+    "designation": "VP Digital Banking, FinTrust SG",
+    "email": "lisa.wong@fintrust.sg",
+    "phone": "+65 6225 5678",
+    "feedback": "Mobile banking app with biometric auth and real-time fraud detection. Noor Alnajah passed all MAS security audits on first submission. Exceptional fintech expertise.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "Carlos Silva",
+    "designation": "Digital Marketing Director, Agência Criativa",
+    "email": "carlos.silva@agenciacriativa.com.br",
+    "phone": "+55 11 5559 9999",
+    "feedback": "Marketing analytics dashboard transformed how we measure ROI. Noor Alnajah integrated 15+ data sources seamlessly. Our clients now demand the same level of insight.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "Sophie Laurent",
+    "designation": "Healthcare IT Manager, Clinique Moderne",
+    "email": "sophie.laurent@cliniquemoderne.fr",
+    "phone": "+33 1 55 55 88 77",
+    "feedback": "Patient management system complies with GDPR and HIPAA standards. Noor Alnajah handled all compliance documentation perfectly. Implementation across 12 clinics was smooth.",
+    "rating": 5,
+    "isApproved": true
+  },
+  {
+    "clientName": "James Okoye",
+    "designation": "COO, AgroTech Nigeria",
+    "email": "james.okoye@agrotech.ng",
+    "phone": "+234 1 555 3344",
+    "feedback": "Supply chain platform reduced food waste by 30% through real-time tracking. Noor Alnajah customized the solution for Nigerian agricultural challenges specifically.",
+    "rating": 5,
+    "isApproved": true
+  }
+]
