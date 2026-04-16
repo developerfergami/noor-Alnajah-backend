@@ -1,4 +1,4 @@
-# Noor Al-Najah Backend API 🌟
+# Noor Al-Najah Backend API 
 
 ## Overview
 RESTful API backend for Noor Al-Najah company website. Powers admin CMS and client-facing features like services/projects showcase, careers, blogs, contact forms, and more.
